@@ -5,6 +5,9 @@ FujiNet, M4 board and friends - games, a mailbox and the toolchains to build the
 
 #### Games
 
+- [**Quest of the Four**](https://github.com/joergr72idb/quest-of-the-four) - four houses, one aether
+  core: a network role-playing game for four players on Atari XL, C64, Apple II and Schneider CPC,
+  each machine fighting for its own house; a tribute to Lord British's classic games
 - [**Retro Tron Battle**](https://github.com/joergr72idb/retro-tron-battle) - network light-cycle duel
   for real Atari XL, C64 and Schneider CPC computers over WiFi, built for Classic Computing 2026
 - [**Retro Game Battle**](https://github.com/joergr72idb/retro-game-battle) - its multi-game successor:
