@@ -34,6 +34,7 @@ each such folder's README names the machine in full.
 |---|---|---|
 | Development kit: compiler (and assembler, BASIC tools) + emulator + network, with a headless `make shot` | `development-kit-<machine>-and-<network>` | `development-kit-atari-xl-and-fujinet`, `development-kit-cpc-and-m4` |
 | fujinet-lib's network calls on other network hardware | `fujinet-network-<machine>` | `fujinet-network-cpc` |
+| Own FujiNet port: hardware and firmware that make a FujiNet for a machine | `fujinet-port-<machine>` | |
 | Scripts that run one machine's emulator with FujiNet-PC | `<machine>-<emulator>-fujinet` | |
 | A program for one machine | `<machine>-<what-it-is>` | `atari-xl-mqtt`, `cpc-telnet` |
 | A game or program for several machines | its own name | `quest-of-the-four`, `retro-tron-battle`, `neon-grid` |
@@ -42,12 +43,13 @@ each such folder's README names the machine in full.
 `<network>` is the network hardware the kit is built for (`fujinet`, `m4`, `spectranet`, ...),
 even while that part of the kit is still being built; the kit's README says how far it is.
 
-## Not decided yet
+## Why `fujinet-port-<machine>`
 
-- **Own hardware or firmware ports of FujiNet.** A name like `fujinet-<machine>` reads like a
-  project of the FujiNet team (whose repositories are called `fujinet-firmware`, `fujinet-lib`,
-  ...), and is easy to confuse with `fujinet-network-<machine>`. Decide on a pattern before the
-  first such repository goes public.
+A plain `fujinet-<machine>` reads like a project of the FujiNet team (whose repositories are
+called `fujinet-firmware`, `fujinet-lib`, ...), and is easy to confuse with
+`fujinet-network-<machine>`, which is only a library. `port` makes clear that it is an own port
+of FujiNet to that machine, and the name sorts away from the libraries. Ports that were started
+under the old pattern are renamed before they go public.
 
 ## Exceptions that stay
 
