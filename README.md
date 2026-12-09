@@ -9,8 +9,7 @@ best way I know to learn (and teach) how computers really work.
 ```
   people             a course for trainees, built on these projects (private)
   things on the net  games, a mailbox, a telnet client, MQTT, demos
-  the connection     FujiNet, Meatloaf, M4, Spectranet - and new FujiNet interfaces for
-                     machines that never had one: CPC, Sinclair QL, Atari ST (in progress)
+  the connection     FujiNet, Meatloaf, M4, Spectranet - and some ideas for new hardware
   the workbench      development kits for 8 machines: compiler, emulator, network emulation,
                      headless screenshots and an MCP server for AI agents
 ```
