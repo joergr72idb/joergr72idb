@@ -52,9 +52,14 @@ can drive the emulator itself):
   cc65, fujinet-lib, cadius, FujiNet Go
 - [Atari ST + STinG](https://github.com/joergr72idb/development-kit-atari-st-and-sting) -
   GCC 13 (mintelf), Hatari + EmuTOS; networking with STinG is the next step
+- [IBM PC/AT + FujiNet](https://github.com/joergr72idb/development-kit-pc-and-fujinet) -
+  Open Watcom, fujinet-lib, FreeDOS, 86Box + FujiNet-PC (RS232); IBM's ROMs are not included
+- [Sinclair QL](https://github.com/joergr72idb/development-kit-ql-and-fujinet) -
+  C68 (xtc68), vasm, sQLux with Minerva; the base for a FujiNet for the QL
+- [ZX Spectrum + Spectranet](https://github.com/joergr72idb/development-kit-zx-spectrum-and-spectranet) -
+  z88dk, the Spectranet libraries, Fuse with the Spectranet emulated
 
-The first four run on macOS and Linux, the Atari ST kit on Linux. Kits for the Sinclair QL, the
-IBM PC/AT and the ZX Spectrum exist too, not public yet.
+The first four run on macOS and Linux, the other four on Linux.
 
 #### Libraries
 
