@@ -24,6 +24,7 @@ One fixed name per machine, used in every repository name:
 | IBM PC/AT and compatibles | `pc` |
 | Sinclair QL | `ql` |
 | ZX Spectrum | `zx-spectrum` |
+| Commodore Amiga | `amiga` |
 
 Inside a repository, folders may use short forms (for example `clients/atari`, `clients/zx`);
 each such folder's README names the machine in full.
