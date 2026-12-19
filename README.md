@@ -15,7 +15,7 @@ best way I know to learn (and teach) how computers really work.
   people             a course for trainees, built on these projects (private)
   things on the net  games, a mailbox, a telnet client, MQTT, demos
   the connection     FujiNet, Meatloaf, M4, Spectranet - and some ideas for new hardware
-  the workbench      development kits for 8 machines: compiler, emulator, network emulation,
+  the workbench      development kits for 9 machines: compiler, emulator, network emulation,
                      headless screenshots and an MCP server for AI agents
 ```
 
@@ -48,9 +48,6 @@ Not everything is public yet. This is what's on the bench right now:
 
   <img src="images/fujinet-cpc-carrier-v2.png" alt="FujiNet carrier board for the Schneider CPC, version 2, in 3D: the expansion-port connector on the left, the sockets for the two modules still empty" width="720">
 
-- **Commodore Amiga + FujiNet** - the ninth development kit, used like the other eight: vbcc,
-  FS-UAE, FujiNet on the serial port, `make shot` and `make mcp`. It is aimed at the Amiga 500
-  and 2000.
 - **Retro Workbench** - a Visual Studio Code extension on top of the kits: write a program once,
   then build it for many machines, run each one in its emulator and get a screenshot back, all
   from one project file. A new machine joins by importing its kit. Quest of the Four already
@@ -63,7 +60,7 @@ Not everything is public yet. This is what's on the bench right now:
 
 - [**Quest of the Four**](https://github.com/joergr72idb/quest-of-the-four) - four houses, one aether
   core: a network role-playing game for four players, with clients for Atari XL, C64, Apple II,
-  Schneider CPC, Atari ST, IBM PC/AT, Sinclair QL and ZX Spectrum; a tribute to Lord British's classic games
+  Schneider CPC, Atari ST, IBM PC/AT, Sinclair QL, ZX Spectrum and Commodore Amiga; a tribute to Lord British's classic games
 - [**Retro Tron Battle**](https://github.com/joergr72idb/retro-tron-battle) - network light-cycle duel
   for real Atari XL, C64 and Schneider CPC computers over WiFi, built for Classic Computing 2026
 - [**Retro Game Battle**](https://github.com/joergr72idb/retro-game-battle) - its multi-game successor:
@@ -100,8 +97,10 @@ can drive the emulator itself):
   C68 (xtc68), vasm, sQLux with Minerva; the base for a FujiNet for the QL
 - [ZX Spectrum + Spectranet](https://github.com/joergr72idb/development-kit-zx-spectrum-and-spectranet) -
   z88dk, the Spectranet libraries, Fuse with the Spectranet emulated
+- [Commodore Amiga + FujiNet](https://github.com/joergr72idb/development-kit-amiga-and-fujinet) -
+  vbcc, NDK 3.2, FS-UAE with AROS, FujiNet-PC on the serial port; aimed at the Amiga 500 and 2000
 
-The first four run on macOS and Linux, the other four on Linux.
+The first four run on macOS and Linux, the other five on Linux.
 
 #### Libraries
 
