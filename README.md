@@ -17,6 +17,43 @@ best way I know to learn (and teach) how computers really work.
 Each layer gives the one above it a reason to exist: the kits build the games, the games prove the
 connections work, and the course explains all of it.
 
+#### Coming up 🛠️
+
+Not everything is public yet. This is what's on the bench right now:
+
+- **Coaching** - the course for trainees that all of this is for. It starts with numbers, logic
+  and bytes, goes on to 6502 assembly and a logic analyser on a real bus, has one lesson per
+  machine, and ends with coding together with AI agents. I have run every exercise myself on the
+  kits below. In English, with a German version.
+
+  <img src="images/coaching-lesson.png" alt="A lesson in the course web app: the lesson on the left, the trainee's notes on the right" width="720">
+
+- **fujinet-network for the ZX Spectrum** - fujinet-lib's network calls on top of the Spectranet,
+  just as fujinet-network-cpc does for the M4: a program written for FujiNet on the Atari, C64 or
+  Apple II uses the same calls on a Spectrum. TCP client and server already work, HTTP comes next.
+- **FujiNet hardware for the Schneider CPC** - a FujiNet that plugs into the CPC 6128's expansion
+  port, for network and disks. The design follows the FujiNet team's own designs closely: an
+  RP2350B on the computer's bus and an ESP32-S3 running the standard FujiNet firmware. That way
+  I can focus on what the CPC needs. It already runs in the emulator, the RP2350B and ESP32-S3
+  modules have arrived, and next comes the breadboard, with a logic analyser on the bus. Version
+  2 of the carrier board is designed: it takes the two modules in sockets and connects to the CPC
+  by a ribbon cable. The board still needs more time, and I need to improve my skills first 😉.
+  My friend Jürgen has helped me a lot with it: he is coaching me here and leading me through the
+  new world of making hardware.
+
+  <img src="images/fujinet-cpc-carrier-v2.png" alt="FujiNet carrier board for the Schneider CPC, version 2, in 3D: the expansion-port connector on the left, the sockets for the two modules still empty" width="720">
+
+- **Commodore Amiga + FujiNet** - the ninth development kit, used like the other eight: vbcc,
+  FS-UAE, FujiNet on the serial port, `make shot` and `make mcp`. It is aimed at the Amiga 500
+  and 2000.
+- **Retro Workbench** - a Visual Studio Code extension on top of the kits: write a program once,
+  then build it for many machines, run each one in its emulator and get a screenshot back, all
+  from one project file. A new machine joins by importing its kit. Quest of the Four already
+  builds and runs this way on eight machines, and an AI assistant in VS Code can port a program
+  from one machine to the others.
+
+  <img src="images/retro-workbench-quest.png" alt="Quest of the Four in VS Code: eight machines built and screenshotted from one project file" width="720">
+
 #### Games
 
 - [**Quest of the Four**](https://github.com/joergr72idb/quest-of-the-four) - four houses, one aether
