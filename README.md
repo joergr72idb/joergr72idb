@@ -1,5 +1,10 @@
 ### Hi, I'm joergr72idb 👋
 
+> **Made with AI:** most of what you find here was built together with Claude, Anthropic's AI
+> assistant: much of the code, the documentation and the texts. The ideas, the hardware, the tests
+> on real machines and the decisions about what goes in are mine. If you'd rather not spend your
+> time on AI-assisted work, that's completely fine - thanks for stopping by!
+
 Old computers as full members of today's network - and using them to teach. Retro machines are
 small enough to understand completely and documented down to the last pin, which makes them the
 best way I know to learn (and teach) how computers really work.
