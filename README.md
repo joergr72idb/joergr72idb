@@ -94,7 +94,7 @@ can drive the emulator itself):
 - [IBM PC/AT + FujiNet](https://github.com/joergr72idb/development-kit-pc-and-fujinet) -
   Open Watcom, fujinet-lib, FreeDOS, 86Box + FujiNet-PC (RS232); IBM's ROMs are not included
 - [Sinclair QL](https://github.com/joergr72idb/development-kit-ql-and-fujinet) -
-  C68 (xtc68), vasm, sQLux with Minerva; the base for a FujiNet for the QL
+  C68 (xtc68), GNU as, sQLux with Minerva; the base for a FujiNet for the QL
 - [ZX Spectrum + Spectranet](https://github.com/joergr72idb/development-kit-zx-spectrum-and-spectranet) -
   z88dk, the Spectranet libraries, Fuse with the Spectranet emulated
 - [Commodore Amiga + FujiNet](https://github.com/joergr72idb/development-kit-amiga-and-fujinet) -
