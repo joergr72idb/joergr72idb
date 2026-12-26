@@ -48,11 +48,16 @@ Not everything is public yet. This is what's on the bench right now:
 
   <img src="images/fujinet-cpc-carrier-v2.png" alt="FujiNet carrier board for the Schneider CPC, version 2, in 3D: the expansion-port connector on the left, the sockets for the two modules still empty" width="720">
 
-- **Retro Workbench** - a Visual Studio Code extension on top of the kits: write a program once,
-  then build it for many machines, run each one in its emulator and get a screenshot back, all
-  from one project file. A new machine joins by importing its kit. Quest of the Four already
-  builds and runs this way on eight machines, and an AI assistant in VS Code can port a program
-  from one machine to the others.
+#### Start here
+
+- [**retro-getting-started**](https://github.com/joergr72idb/retro-getting-started) - the way in:
+  the nine machines, the words you will meet, a step-by-step guide, and two scripts that fetch the
+  kits and a ready VS Code with the workbench
+- [**Retro Workbench**](https://github.com/joergr72idb/retro-workbench) - a Visual Studio Code
+  extension on top of the kits: write a program once, then build it for many machines, run each
+  one in its emulator and get a screenshot back, all from one project file. A new machine joins
+  by importing its kit. Quest of the Four builds and runs this way on all nine machines, and an AI
+  assistant in VS Code can port a program from one machine to the others.
 
   <img src="images/retro-workbench-quest.png" alt="Quest of the Four in VS Code: eight machines built and screenshotted from one project file" width="720">
 
@@ -98,9 +103,9 @@ can drive the emulator itself):
 - [ZX Spectrum + Spectranet](https://github.com/joergr72idb/development-kit-zx-spectrum-and-spectranet) -
   z88dk, the Spectranet libraries, Fuse with the Spectranet emulated
 - [Commodore Amiga + FujiNet](https://github.com/joergr72idb/development-kit-amiga-and-fujinet) -
-  vbcc, NDK 3.2, FS-UAE with AROS, FujiNet-PC on the serial port; aimed at the Amiga 500 and 2000
+  vbcc (GCC from amiga-gcc on macOS), NDK 3.2, FS-UAE with AROS, FujiNet-PC on the serial port; aimed at the Amiga 500 and 2000
 
-The first four run on macOS and Linux, the other five on Linux.
+All nine run on Linux and macOS, and on Windows inside WSL2.
 
 #### Libraries
 
