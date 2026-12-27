@@ -109,7 +109,7 @@ can drive the emulator itself):
 - [ZX Spectrum + Spectranet](https://github.com/joergr72idb/development-kit-zx-spectrum-and-spectranet) -
   z88dk, the Spectranet libraries, Fuse with the Spectranet emulated
 - [Commodore Amiga + FujiNet](https://github.com/joergr72idb/development-kit-amiga-and-fujinet) -
-  vbcc (GCC from amiga-gcc on macOS), NDK 3.2, FS-UAE with AROS, FujiNet-PC on the serial port; aimed at the Amiga 500 and 2000
+  GCC 6.5 from amiga-gcc (vbcc optional on Linux), NDK 3.2, FS-UAE with AROS, FujiNet-PC on the serial port; aimed at the Amiga 500 and 2000
 
 All nine run on Linux and macOS, and on Windows inside WSL2.
 
