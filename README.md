@@ -12,7 +12,7 @@ best way I know to learn (and teach) how computers really work.
 #### How it fits together
 
 ```
-  people             a course for trainees, built on these projects (private)
+  people             a course for trainees, built on these projects
   things on the net  games, a mailbox, a telnet client, MQTT, demos
   the connection     FujiNet, Meatloaf, M4, Spectranet - and some ideas for new hardware
   the workbench      development kits for 9 machines: compiler, emulator, network emulation,
@@ -22,16 +22,22 @@ best way I know to learn (and teach) how computers really work.
 Each layer gives the one above it a reason to exist: the kits build the games, the games prove the
 connections work, and the course explains all of it.
 
+#### The course
+
+- [**Coaching**](https://github.com/joergr72idb/coaching) - the course for trainees that all of
+  this is for. It starts with numbers, logic and bytes, goes on to 6502 assembly and a logic
+  analyser on a real bus, wires gates in a browser simulator, has one lesson per machine, and then
+  takes the projects below apart - ending with working like a project team: tags and releases,
+  tests, going public, one program on nine machines. I have run every exercise myself on the kits
+  below. 57 lessons in English, with a German version, each with notes, a trainer sheet and
+  answers, in a small web app that needs nothing but Python. Its framework makes a course on any
+  other topic, too.
+
+  <img src="images/coaching-lesson.png" alt="A lesson in the course web app: the lesson on the left, the trainee's notes on the right" width="720">
+
 #### Coming up 🛠️
 
 Not everything is public yet. This is what's on the bench right now:
-
-- **Coaching** - the course for trainees that all of this is for. It starts with numbers, logic
-  and bytes, goes on to 6502 assembly and a logic analyser on a real bus, has one lesson per
-  machine, and ends with coding together with AI agents. I have run every exercise myself on the
-  kits below. In English, with a German version.
-
-  <img src="images/coaching-lesson.png" alt="A lesson in the course web app: the lesson on the left, the trainee's notes on the right" width="720">
 
 - **fujinet-network for the ZX Spectrum** - fujinet-lib's network calls on top of the Spectranet,
   just as fujinet-network-cpc does for the M4: a program written for FujiNet on the Atari, C64 or
