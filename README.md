@@ -39,9 +39,6 @@ connections work, and the course explains all of it.
 
 Not everything is public yet. This is what's on the bench right now:
 
-- **fujinet-network for the ZX Spectrum** - fujinet-lib's network calls on top of the Spectranet,
-  just as fujinet-network-cpc does for the M4: a program written for FujiNet on the Atari, C64 or
-  Apple II uses the same calls on a Spectrum. TCP client and server already work, HTTP comes next.
 - **FujiNet hardware for the Schneider CPC** - a FujiNet that plugs into the CPC 6128's expansion
   port, for network and disks. The design follows the FujiNet team's own designs closely: an
   RP2350B on the computer's bus and an ESP32-S3 running the standard FujiNet firmware. That way
@@ -118,6 +115,13 @@ All nine run on Linux and macOS, and on Windows inside WSL2.
 - [**fujinet-network-cpc**](https://github.com/joergr72idb/fujinet-network-cpc) - fujinet-lib's
   network calls for the Schneider CPC with the M4 board: a program written for FujiNet on the
   Atari, C64 or Apple II uses the same calls on the CPC
+- [**fujinet-network-zx-spectrum**](https://github.com/joergr72idb/fujinet-network-zx-spectrum) - the
+  same calls on the ZX Spectrum, on top of the Spectranet. TCP client and server work, HTTP comes
+  next; tested in the emulator so far
+- [**fujinet-ql**](https://github.com/joergr72idb/fujinet-ql) - an experiment: FujiNet for the
+  Sinclair QL, in the emulator only so far
+
+These three are my own projects, not official FujiNet projects.
 
 #### Odds and ends
 
