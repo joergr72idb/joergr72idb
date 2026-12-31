@@ -90,6 +90,17 @@ Not everything is public yet. This is what's on the bench right now:
 - [**cpc-telnet**](https://github.com/joergr72idb/cpc-telnet) - telnet client for the Schneider CPC
   with the M4 board, made for the Berlin Blues BBS
 
+#### Hardware
+
+- [**Poor man's FujiNet RS232**](https://github.com/joergr72idb/poorman-fujinet-rs232) - a serial
+  FujiNet to build yourself, from an ESP32-S3 board, an RS232 module and four wires. It gives an old
+  DOS PC network drives and an internet connection over its COM port. With it, an IBM ThinkPad 390E
+  played Quest of the Four against a real Atari 130XE, C64 and CPC 6128. Firmware, wiring, a fix
+  for the DOS driver and a boot floppy are included; tested on this one PC so far, and not an
+  official FujiNet project
+
+  <img src="images/poorman-fujinet-board.jpg" alt="The ESP32-S3 board and the RS232 module, joined by four wires" width="252"> <img src="images/poorman-fujinet-thinkpad.jpg" alt="An IBM ThinkPad 390E plays Quest of the Four over the self-built FujiNet" width="448">
+
 #### Development kits
 
 Self-contained toolchains with emulators that reach the network. Each has `make shot` (run a
