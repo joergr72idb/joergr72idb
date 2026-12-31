@@ -29,7 +29,7 @@ connections work, and the course explains all of it.
   analyser on a real bus, wires gates in a browser simulator, has one lesson per machine, and then
   takes the projects below apart - ending with working like a project team: tags and releases,
   tests, going public, one program on nine machines. Every exercise has been run on the kits
-  below. 63 lessons in English, with a German version, each with notes, a trainer sheet and
+  below. 68 lessons in English, with a German version, each with notes, a trainer sheet and
   answers, in a small web app that needs nothing but Python. Its framework makes a course on any
   other topic, too.
 
