@@ -28,10 +28,10 @@ connections work, and the course explains all of it.
   this is for. It starts with numbers, logic and bytes, goes on to 6502 assembly and a logic
   analyser on a real bus, wires gates in a browser simulator, has one lesson per machine, and then
   takes the projects below apart - ending with working like a project team: tags and releases,
-  tests, going public, one program on nine machines. Every exercise has been run on the kits
-  below. 68 lessons in English, with a German version, each with notes, a trainer sheet and
-  answers, in a small web app that needs nothing but Python. Its framework makes a course on any
-  other topic, too.
+  tests, going public, one program on nine machines. Nearly every exercise has been run on the
+  kits below; the trainer sheets for the newest lessons say what hasn't been tried. 68 lessons in
+  English, with a German version, each with notes, a trainer sheet and answers, in a small web app
+  that needs nothing but Python. Its framework makes a course on any other topic, too.
 
   <img src="images/coaching-lesson.png" alt="A lesson in the course web app: the lesson on the left, the trainee's notes on the right" width="720">
 
