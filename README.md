@@ -29,7 +29,7 @@ connections work, and the course explains all of it.
   analyser on a real bus, wires gates in a browser simulator, has one lesson per machine, and then
   takes the projects below apart - ending with working like a project team: tags and releases,
   tests, going public, one program on nine machines. I have run every exercise myself on the kits
-  below. 57 lessons in English, with a German version, each with notes, a trainer sheet and
+  below. 63 lessons in English, with a German version, each with notes, a trainer sheet and
   answers, in a small web app that needs nothing but Python. Its framework makes a course on any
   other topic, too.
 
@@ -42,8 +42,9 @@ Not everything is public yet. This is what's on the bench right now:
 - **FujiNet hardware for the Schneider CPC** - a FujiNet that plugs into the CPC 6128's expansion
   port, for network and disks. The design follows the FujiNet team's own designs closely: an
   RP2350B on the computer's bus and an ESP32-S3 running the standard FujiNet firmware. That way
-  I can focus on what the CPC needs. It already runs in the emulator, the RP2350B and ESP32-S3
-  modules have arrived, and next comes the breadboard, with a logic analyser on the bus. Version
+  I can focus on what the CPC needs. It already runs in the emulator. On the real modules, the
+  ESP32-S3 has loaded our firmware onto the RP2350B and started it; next comes the breadboard,
+  with a logic analyser on the bus, and then the CPC itself. Version
   2 of the carrier board is designed: it takes the two modules in sockets and connects to the CPC
   by a ribbon cable. The board still needs more time, and I need to improve my skills first 😉.
   My friend Jürgen has helped me a lot with it: he is coaching me here and leading me through the
