@@ -73,6 +73,12 @@ Not everything is public yet. This is what's on the bench right now:
   for real Atari XL, C64 and Schneider CPC computers over WiFi, built for Classic Computing 2026
 - [**Retro Game Battle**](https://github.com/joergr72idb/retro-game-battle) - its multi-game successor:
   Tron, Snake, Pong and Artillery on Atari, C64, CPC and Apple II
+- [**Solder Bugs**](https://github.com/joergr72idb/solder-bugs) - a small shooter for all nine machines
+  from one C source, with a shared online high score list: bugs fall onto your workbench, the
+  soldering iron shoots hot solder at them. A good starting point for a game of your own
+
+  <img src="images/solder-bugs.png" alt="Solder Bugs on all nine machines, from the Atari XL to the Amiga" width="720">
+
 - [**NEON GRID**](https://github.com/joergr72idb/neon-grid) - light-cycle duel in the browser, with
   LAN-party and offline access-point mode
 
