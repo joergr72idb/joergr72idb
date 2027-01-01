@@ -14,8 +14,8 @@ best way I know to learn (and teach) how computers really work.
 ```
   people             a course for trainees, built on these projects
   things on the net  games, a mailbox, a telnet client, MQTT, demos
-  the connection     FujiNet, Meatloaf, M4, Spectranet - and some ideas for new hardware
-  the workbench      development kits for 9 machines: compiler, emulator, network emulation,
+  the connection     FujiNet, Meatloaf, M4, Spectranet, TIPI - and some ideas for new hardware
+  the workbench      development kits for 10 machines: compiler, emulator, network emulation,
                      headless screenshots and an MCP server for AI agents
 ```
 
@@ -60,7 +60,7 @@ Not everything is public yet. This is what's on the bench right now:
 - [**Retro Workbench**](https://github.com/joergr72idb/retro-workbench) - a Visual Studio Code
   extension on top of the kits: write a program once, then build it for many machines, run each
   one in its emulator and get a screenshot back, all from one project file. A new machine joins
-  by importing its kit. Quest of the Four builds and runs this way on all nine machines, and an AI
+  by importing its kit. Quest of the Four builds and runs this way on nine machines, and an AI
   assistant in VS Code can port a program from one machine to the others.
 
   <img src="images/retro-workbench-quest.png" alt="Quest of the Four in VS Code: eight machines built and screenshotted from one project file" width="720">
@@ -69,7 +69,7 @@ Not everything is public yet. This is what's on the bench right now:
 
 - [**Quest of the Four**](https://github.com/joergr72idb/quest-of-the-four) - four houses, one aether
   core: a network role-playing game for four players, with clients for Atari XL, C64, Apple II,
-  Schneider CPC, Atari ST, IBM PC/AT, Sinclair QL, ZX Spectrum and Commodore Amiga; a tribute to Lord British's classic games
+  Schneider CPC, Atari ST, IBM PC/AT, Sinclair QL, ZX Spectrum, Commodore Amiga and TI-99/4A; a tribute to Lord British's classic games
 - [**Retro Tron Battle**](https://github.com/joergr72idb/retro-tron-battle) - network light-cycle duel
   for real Atari XL, C64 and Schneider CPC computers over WiFi, built for Classic Computing 2026
 - [**Retro Game Battle**](https://github.com/joergr72idb/retro-game-battle) - its multi-game successor:
@@ -125,8 +125,12 @@ can drive the emulator itself):
   z88dk, the Spectranet libraries, Fuse with the Spectranet emulated
 - [Commodore Amiga + FujiNet](https://github.com/joergr72idb/development-kit-amiga-and-fujinet) -
   GCC 6.5 from amiga-gcc (vbcc optional on Linux), NDK 3.2, FS-UAE with AROS, FujiNet-PC on the serial port; aimed at the Amiga 500 and 2000
+- [TI-99/4A + TIPI](https://github.com/joergr72idb/development-kit-ti99-4a-and-tipi) -
+  GCC 14 for the TMS9900, libti99ALL, MAME with the TIPI emulated; new, tested in the emulator only;
+  TI's ROMs are not included
 
-All nine run on Linux and macOS, and on Windows inside WSL2.
+The first nine run on Linux and macOS, and on Windows inside WSL2. The TI kit is for Linux so far and
+not in the Retro Workbench's list yet.
 
 #### Libraries
 
@@ -136,10 +140,12 @@ All nine run on Linux and macOS, and on Windows inside WSL2.
 - [**fujinet-network-zx-spectrum**](https://github.com/joergr72idb/fujinet-network-zx-spectrum) - the
   same calls on the ZX Spectrum, on top of the Spectranet. TCP client and server work, HTTP comes
   next; tested in the emulator so far
+- [**fujinet-network-ti99-4a**](https://github.com/joergr72idb/fujinet-network-ti99-4a) - the
+  same calls on the TI-99/4A, on top of the TIPI. TCP client works; tested in the emulator only
 - [**fujinet-ql**](https://github.com/joergr72idb/fujinet-ql) - an experiment: FujiNet for the
   Sinclair QL, in the emulator only so far
 
-These three are my own projects, not official FujiNet projects.
+These four are my own projects, not official FujiNet projects.
 
 #### Odds and ends
 
